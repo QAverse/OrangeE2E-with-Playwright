@@ -4,8 +4,13 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
+<<<<<<< HEAD
     <groupId>org.example</groupId>
     <artifactId>OrangeHRMAutomation</artifactId>
+=======
+    <groupId>githubActions</groupId>
+    <artifactId>orangeHRM_playwright_automation</artifactId>
+>>>>>>> 5c67c06849018be028be67181dfd9b637d5cb3d3
     <version>1.0-SNAPSHOT</version>
 
     <properties>
@@ -19,6 +24,16 @@
             <artifactId>playwright</artifactId>
             <version>1.43.0</version>
         </dependency>
+<<<<<<< HEAD
+=======
+        <!-- JUnit 5 -->
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <version>5.10.0</version>
+            <scope>test</scope>
+        </dependency>
+>>>>>>> 5c67c06849018be028be67181dfd9b637d5cb3d3
     </dependencies>
 
     <build>
@@ -35,7 +50,25 @@
                     </execution>
                 </executions>
             </plugin>
+<<<<<<< HEAD
         </plugins>
     </build>
 
 </project>
+=======
+            <!-- Needed to run test classes -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>3.1.2</version>
+                <configuration>
+                    <includes>
+                        <include>**/*Test.java</include>
+                    </includes>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+
+</project>
+>>>>>>> 5c67c06849018be028be67181dfd9b637d5cb3d3
